@@ -1,0 +1,30 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "Ground Lights (R)",
+		"description": "Adds Ground Lights to Bedrock by El Oso Arcade",
+		"uuid": "63dfdc03-fdfb-6fef-14eb-c95c36bdc5ef",
+		"version": [1, 0, 0],
+		"min_engine_version": [1, 16, 0]
+	},
+	"metadata": {
+		"authors": ["El Oso Arcade"],
+		"license": "CC BY-NC-ND 4.0 - Ground Lights MCBE Add-on",
+		"product_type": "addon",
+		"url": "https://github.com/elosoarcade/ground-lights"
+	},
+	"modules": [
+		{
+			"description": "ground lights",
+			"type": "resources",
+			"uuid": "4057239b-5ed1-508e-6d04-5470bb025712",
+			"version": [1, 0, 0]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "fba24389-6152-9e04-7295-013ef0cd0d1b",
+			"version": [1, 0, 0]
+		}
+	]
+}
