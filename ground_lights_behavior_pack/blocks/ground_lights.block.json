@@ -1,5 +1,5 @@
 {
-  "format_version": "1.21.100",
+  "format_version": "1.26.0",
   "minecraft:block": {
     "description": {
       "identifier": "eoa:ground_light",
@@ -9,13 +9,16 @@
     },
     "components": {
       "minecraft:collision_box": {
-        "origin": [-5, 0, -5],
-        "size": [10, 1, 10]
+        "origin": [-3, 0, -3],
+        "size": [6, 1, 6]
       },
       "minecraft:selection_box": {
-        "origin": [-5, 0, -5],
-        "size": [10, 1, 10]
+        "origin": [-3, 0, -3],
+        "size": [6, 1, 6]
       },
+      "minecraft:connection_rule": {
+        "accepts_connections_from": "none"
+      },      
       "minecraft:destructible_by_mining": {
         "seconds_to_destroy": 0.4
       },
@@ -26,10 +29,12 @@
       "minecraft:material_instances": {
         "*": {
           "texture": "ground_light",
-          "render_method": "alpha_test"
+          "render_method": "blend",
+          "face_dimming": false,
+          "ambient_occlusion": false          
         }
       },
-      "minecraft:light_emission": 15,
+      "minecraft:light_emission": 14,
       "minecraft:map_color": "#7d7d7d",
       "minecraft:placement_filter": {
         "conditions": [

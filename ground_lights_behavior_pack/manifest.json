@@ -4,8 +4,8 @@
 		"name": "Ground Lights (B)",
 		"description": "Adds Ground Lights to Bedrock by El Oso Arcade",
 		"uuid": "fba24389-6152-9e04-7295-013ef0cd0d1b",
-		"version": [1, 0, 0],
-		"min_engine_version": [1, 16, 0]
+		"version": [1, 0, 1],
+		"min_engine_version": [1, 26, 0]
 	},
 	"metadata": {
 		"authors": ["El Oso Arcade"],
@@ -16,7 +16,7 @@
 	"modules": [
 		{
 			"description": "Behavior",
-			"version": [1, 0, 0],
+			"version": [1, 0, 1],
 			"uuid": "119daca0-a42c-82ca-0e73-065cc6f8201e",
 			"type": "data"
 		}
@@ -24,7 +24,7 @@
 	"dependencies": [
 		{
 			"uuid": "63dfdc03-fdfb-6fef-14eb-c95c36bdc5ef",
-			"version": [1, 0, 0]
+			"version": [1, 0, 1]
 		}
 	]
 }
